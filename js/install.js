@@ -19,7 +19,7 @@
     : edge ? ['افتح قائمة Edge: النقاط الثلاث.', 'اختر «Apps»، ثم «Install this site as an app».', 'اضغط «Install».']
     : ['اضغط علامة التثبيت في طرف شريط العنوان.', 'إذا ما ظهرت: النقاط الثلاث، ثم «Cast, save, and share»، ثم «Install page as app».', 'اضغط «Install».'];
   // الآيفون يعطي التطبيق ذاكرة منفصلة عن Safari
-  const list = has => `<ol class="steps">${steps().map(t => `<li>${t}</li>`).join('')}</ol>${ios && !inApp ? `<p class="mut">${has ? 'في الآيفون التطبيق يبدأ فارغاً. نزّل نسخة احتياطية من صفحة «أنا» قبل، ثم استرجعها داخل التطبيق.' : 'في الآيفون ثبّته قبل ما تبدأ خطتك، لأن التطبيق له ذاكرة منفصلة عن المتصفح.'}</p>` : ''}`;
+  const list = has => `<ol class="steps">${steps().map(t => `<li>${t.replace(/[A-Za-z][A-Za-z, ]*[A-Za-z]/g, '<bdi>$&</bdi>')}</li>`).join('')}</ol>${ios && !inApp ? `<p class="mut">${has ? 'في الآيفون التطبيق يبدأ فارغاً. نزّل نسخة احتياطية من صفحة «أنا» قبل، ثم استرجعها داخل التطبيق.' : 'في الآيفون ثبّته قبل ما تبدأ خطتك، لأن التطبيق له ذاكرة منفصلة عن المتصفح.'}</p>` : ''}`;
   const Install = {
     can: () => web && !inside(), card: () => web && !inside() && !get(), inside, list, later: () => set('no'),
     ready: () => !!ask,

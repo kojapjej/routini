@@ -1,6 +1,6 @@
 // كل إصدار يُحفظ كاملاً على الجهاز ثم يحل محل القديم مرة واحدة، فيعمل بلا إنترنت ولا تختلط ملفات نسختين.
 // بيانات الشخص ليست هنا، فلا يمسها التحديث. رقم الإصدار يحسبه tools/github.mjs من محتوى الملفات.
-const V = 'fecdfe098f', C = 'pos-' + V, F = 'posfonts-1', FONT = 'https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&display=swap';
+const V = '61771c1aaa', C = 'pos-' + V, F = 'posfonts-1', FONT = 'https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&display=swap';
 const FILES = ['./', 'css/style.css', 'js/store.js', 'js/google.js', 'js/parse.js', 'js/book.js', 'js/maps.js', 'js/arrange.js', 'js/plan.js', 'js/advisor.js', 'js/scene3d.js', 'js/doors.js', 'js/city.js', 'js/install.js', 'js/app.js', 'js/pdf.js', 'manifest.webmanifest', 'icons/app-192.png', 'icons/app-512.png', 'icons/mask-512.png', 'icons/apple-180.png'];
 const home = new URL('./', location.href).href;
 async function save() {
