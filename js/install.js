@@ -21,6 +21,7 @@
   // الآيفون يعطي التطبيق ذاكرة منفصلة عن Safari
   const list = has => `<ol class="steps">${steps().map(t => `<li>${t.replace(/[A-Za-z][A-Za-z, ]*[A-Za-z]/g, '<bdi>$&</bdi>')}</li>`).join('')}</ol>${ios && !inApp ? `<p class="mut">${has ? 'في الآيفون التطبيق يبدأ فارغاً. نزّل نسخة احتياطية من صفحة «أنا» قبل، ثم استرجعها داخل التطبيق.' : 'في الآيفون ثبّته قبل ما تبدأ خطتك، لأن التطبيق له ذاكرة منفصلة عن المتصفح.'}</p>` : ''}`;
   const Install = {
+    web, built: '2026-12-28',
     can: () => web && !inside(), card: () => web && !inside() && !get(), inside, list, later: () => set('no'),
     ready: () => !!ask,
     prompt: async other => { const e = ask; try { await e.prompt(); } catch (x) { return other(); } ask = null; const r = await e.userChoice; if (r.outcome !== 'accepted') say('ما تثبّت. تقدر تثبّته أي وقت من صفحة «أنا».'); },
