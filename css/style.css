@@ -436,3 +436,8 @@ textarea.g{field-sizing:content;resize:none;overflow:hidden;overflow-wrap:anywhe
 .tile b{flex:1;min-width:0;font-weight:500;overflow-wrap:anywhere}.tile .btn{flex:none}.hold{flex:none;display:grid;place-items:center;width:44px;height:52px;margin-inline-start:-8px;color:var(--soft);touch-action:none}
 .dash.arr .dcol>.lift{position:relative;z-index:9;pointer-events:none;border-color:var(--accent);box-shadow:0 18px 44px var(--shade)}.lifting,.lifting *{cursor:grabbing!important}
 @media(max-width:640px){.arrbar{top:8px}}
+
+/* التثبيت كتطبيق */
+.getapp{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-bottom:16px}.getapp img{border-radius:14px;flex:none}.getapp>div:not(.row){flex:1 1 220px;min-width:0}.getapp h2,.getapp p{margin:0}
+.steps{margin:12px 0;padding-inline-start:24px;display:grid;gap:10px;text-align:start}
+.inst{max-width:520px;margin-inline:auto}.inst summary{list-style:none;cursor:pointer;width:max-content;max-width:100%;margin-inline:auto}.inst summary::-webkit-details-marker{display:none}
